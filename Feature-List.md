@@ -20,7 +20,7 @@
   * All users can view movie statuses of other users.
 
 ### 5. Movies
-  * All movies display title, capsule description, director, year, cast, cover image, tags.
+  * All movies display title, capsule description, director, year, cover image, tags.
   * All users can see the star-rating of a movie.
   * All users can click on a tag to view a list of movies that contain that tag.
   * Logged in users can submit suggestions for movies to add to database.
