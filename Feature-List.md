@@ -7,7 +7,7 @@
   * Logged in users are directed to their profile page which displays their shelves.
   * Logged out users are directed to homepage with curated movie shelves.
 
-### 2. Hosting on Heroku
+### 2. Production hosted on Heroku
 
 ### 3. Reviews
   * Logged in users can post reviews with star-rating and text.
