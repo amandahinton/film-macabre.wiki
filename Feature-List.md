@@ -20,17 +20,16 @@
   * All users can view movie statuses of other users.
 
 ### 5. Movies
-  * All movies display title, capsule description, director, year, cast, cover image, tags
-
+  * All movies display title, capsule description, director, year, cast, cover image, tags.
   * All users can see the star-rating of a movie.
   * All users can click on a tag to view a list of movies that contain that tag.
   * Logged in users can submit suggestions for movies to add to database.
 
 ### 6. Shelves
-  * Logged in users have one shelf per status.
+  * Logged in users have one shelf per movie status (favorites, watched, wants to watch).
+  * Logged in users can create a custom shelf with shelf name, pick movies that apply, no cap on number of movies.
   * Users shelves update as they change a movie's status.
   * All users can see how many users have top-ten-favorited a movie.
-  * Logged in users can create a custom shelf with shelf name, pick movies that apply, no cap on number of movies.
   * Logged in users can edit and delete their playlist shelves.
   * All users can view playlist shelves of other users.
   * Logged in users can follow or like another users playlist, and see a list of those follows/likes.
