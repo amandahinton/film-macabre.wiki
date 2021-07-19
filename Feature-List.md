@@ -21,7 +21,7 @@
 
 ### 5. Movies
   * All movies display title, capsule description, director, year, cast, cover image, tags
-  * All users can search for a movie by title, year, or tags.
+
   * All users can see the star-rating of a movie.
   * All users can click on a tag to view a list of movies that contain that tag.
   * Logged in users can submit suggestions for movies to add to database.
@@ -30,12 +30,13 @@
   * Logged in users have one shelf per status.
   * Users shelves update as they change a movie's status.
   * All users can see how many users have top-ten-favorited a movie.
-
-### 7. Playlist Shelves
   * Logged in users can create a custom shelf with shelf name, pick movies that apply, no cap on number of movies.
   * Logged in users can edit and delete their playlist shelves.
   * All users can view playlist shelves of other users.
   * Logged in users can follow or like another users playlist, and see a list of those follows/likes.
+
+### 7. Search - Bonus Feature
+  * All users can search for a movie by title, year, or tags.
 
 ### 8. Production README
   * Brief explanation of what the app is and does.
