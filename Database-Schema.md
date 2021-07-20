@@ -12,26 +12,34 @@
 
 ## Movies
 |  column name | data type  | details   | 
-
+|---|---|---|
+|   |   |   |
 
 ## Shelves
 |  column name | data type  | details   | 
-
+|---|---|---|
+|   |   |   |
 
 ## Reviews
 |  column name | data type  | details   | 
-
+|---|---|---|
+|   |   |   |
 
 ## Tags
 |  column name | data type  | details   | 
-
+|---|---|---|
+|   |   |   |
 
 ## Movies_tags
 |  column name | data type  | details   | 
-
+|---|---|---|
+|   |   |   |
 
 ## Movies_shelves
 |  column name | data type  | details   | 
+|---|---|---|
+|   |   |   |
+
 
 ## Schema
 ![](https://github.com/amandahinton/film-macabre/blob/main/design/film-macabre.png)
