@@ -1,4 +1,6 @@
-## Users
+## Film Macabre
+
+### Users
 |  column name | data type  | details   | 
 |---|---|---|
 | id | integer  | not null, primary key  | 
@@ -10,36 +12,36 @@
 * index on email
 
 
-## Movies
+### Movies
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
-## Shelves
+### Shelves
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
-## Reviews
+### Reviews
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
-## Tags
+### Tags
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
-## Movies_tags
+### Movies_tags
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
-## Movies_shelves
+### Movies_shelves
 |  column name | data type  | details   | 
 |---|---|---|
 |   |   |   |
 
 
-## Schema
+### Schema
 ![](https://github.com/amandahinton/film-macabre/blob/main/design/film-macabre.png)
