@@ -7,6 +7,6 @@
 | lastName | varchar  |  not null  | 
 | email  | varchar  |  not null, unique  |   
 | password  | varchar  | not null   |   
-index on email
+* index on email
 
 ![](https://github.com/amandahinton/film-macabre/blob/main/design/film-macabre.png)
