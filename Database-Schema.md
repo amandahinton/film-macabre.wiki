@@ -1,4 +1,4 @@
-## Film Macabre
+## The Film Macabre database consists of 7 tables.
 
 ### Users
 |  column name | data type  | details   | 
