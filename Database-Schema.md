@@ -44,4 +44,4 @@
 
 
 ### Schema
-![](https://github.com/amandahinton/film-macabre/blob/main/design/film-macabre.png)
+![](https://github.com/amandahinton/film-macabre/blob/main/design/database_schema.png)
