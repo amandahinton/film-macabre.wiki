@@ -8,6 +8,7 @@
 | firstName  | varchar   | not null   | 
 | lastName | varchar  |  not null  | 
 | email  | varchar  |  not null, unique  |   
+| age  | integer  |  not null |   
 | password  | varchar  | not null   |   
 * index on email
 
