@@ -1,4 +1,4 @@
-## The Film Macabre database consists of 7 tables storing information on users, movies, and the interactions between them.
+## Schema of the PostgresQL database, which consists of 7 tables storing information on users, movies, and the interactions between them.
 
 ### Users
 |  column name | data type  | details   | 
