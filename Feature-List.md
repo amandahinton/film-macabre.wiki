@@ -1,4 +1,4 @@
-## Film Macabre, a GoodReads clone, is a website for users to discover, discuss, and review horror films and maintain their own curated collection of scary movies.
+## List of features needed for the minimum viable product, MVP
 
 ### 1. New account creation, log in, log out, and guest/demo login
   * Users can sign up, log in, and log out
