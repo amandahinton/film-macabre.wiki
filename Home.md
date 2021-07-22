@@ -1,5 +1,5 @@
 # Film Macabre is a website for users to discover and review horror films and to maintain their own curated collection of scary movies.
-## Inspired by GoodReads
+Inspired by GoodReads
 
 ### [Feature List](https://github.com/amandahinton/film-macabre/wiki/Database-Schema)
 List of features needed for the minimum viable product (MVP)
