@@ -1,4 +1,6 @@
-## Schema of the PostgresQL database, which consists of 7 tables storing information on users, movies, and the interactions between them.
+# Schema of the PostgresQL database, which consists of 7 tables storing information on users, movies, and the interactions between them.
+
+## Tables in Database
 
 ### Users
 |  column name | data type  | details   | 
@@ -44,5 +46,5 @@
 |   |   |   |
 
 
-### Schema
+## Schema Diagram
 ![](https://github.com/amandahinton/film-macabre/blob/main/design/database_schema.png)
