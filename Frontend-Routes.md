@@ -44,10 +44,10 @@ All pages will have navigation bar with login/signup/logout buttons. Logged in u
 * This page displays all of the available details of an individual movie, including aggregate rating and truncated reviews.
     * GET /movies/:id
 
-## /reviews/new
+## /movies/:id/reviews/new
 * This page displays a form for users to submit a review on a specific movie.
-    * GET /reviews/new
-    * POST /reviews/new
+    * GET /movies/:id/reviews/new
+    * POST /movies/:id/reviews/new
 
 ## /reviews/:id
 * This page displays one review in total.
