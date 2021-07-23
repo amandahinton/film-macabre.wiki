@@ -44,7 +44,7 @@
             * So that I can curate a custom playlist.
 ### Viewing Shelves
 * As a logged in user, I want to be able to view my shelves and other users' shelves.
-    * When I'm on the /users/:id/shelves page:
+    * When I'm on the /users/:id page:
         * I can view all of the shelves of the user with that id.
             * So that I can read and interact with my own movie collections and browse the shelves of others.
 * As a logged in user, I want to be able to view a specific shelf and all movies contained in it.
