@@ -2,19 +2,23 @@
 
 All pages will have navigation bar with login/signup or logout buttons
 
-## /login
-* This page displays a log in form
-    * GET /login
-    * POST /login
-
 ## /register
 * This page displays a register form.
     * GET /register
     * POST /register
 
+## /login
+* This page displays a log in form
+    * GET /login
+    * POST /login
+
 ## /
-* This page displays three featured shelves and hero image with application introduction. Logged in users have a button to go to their profile page.  Logged out users have a register button.
+* The homepage displays three featured shelves and hero image with application introduction. Logged in users have a button to go to their profile page. Logged out users have a register button.
     * GET /
+
+## /users/:id
+* This is their profile page, which includes the user's shelves and a list of their reviews.
+    * GET users/:id
 
 ## /shelves/new
 * This page displays a form with which a logged in user can craft a new shelf.
@@ -31,14 +35,19 @@ All pages will have navigation bar with login/signup or logout buttons
 * This page displays all of the movies in our database ordered by various options (aggregate rating, most recently added, year released, alphabetical).  Users can also filter by tag, director, etc...
     * GET /movies
 
+## /movies/new
+* This page displays a form for users to suggest new movies to be added to the application.
+    * GET /movies/new
+    * POST /movies/new
+
 ## /movies/:id
 * This page displays all of the available details of the movie including aggregate rating and truncated reviews.
     * GET /movies/:id
 
-## /movies/new (suggestion)
-* This page displays a form for users to suggest new movies to be added to the application.
-    * GET /movies/new
-    * POST /movies/new
+## /reviews/new
+* This page displays a form for users to submit a review.
+    * GET /reviews/new
+    * POST /reviews/new
 
 ## /reviews/:id
 * This page displays one review in total.
@@ -46,11 +55,4 @@ All pages will have navigation bar with login/signup or logout buttons
     * PUT /reviews/:id
     * DELETE /reviews/:id
 
-## /reviews/new
-* This page displays a form for users to submit a review.
-    * GET /reviews/new
-    * POST /reviews/new
 
-## /users/:id
-* This is their profile page, which includes the user's shelves and a list of their reviews.
-    * GET users/:id
