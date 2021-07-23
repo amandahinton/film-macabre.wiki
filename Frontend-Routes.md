@@ -4,13 +4,13 @@ All pages will have navigation bar with login/signup/logout buttons. Logged in u
 
 ## /register
 * This page displays a registration form.
-    * GET /register
-    * POST /register
+    * GET users/register
+    * POST users/register
 
 ## /login
 * This page displays a login form.
-    * GET /login
-    * POST /login
+    * GET users/login
+    * POST users/login
 
 ## /
 * The homepage displays three featured shelves and hero image with application introduction. Logged in users have a button to go to their profile page. Logged out users have a register button. Additional movie discovery features may be added.
