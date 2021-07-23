@@ -20,7 +20,7 @@
   * All movies display title, capsule description, director, year, cover image, tags
   * All users can see all movies
   * All users can see the star-rating of a movie
-  * All users can click on a tag to view a list of movies that contain that tag
+  * All users can click on a tag to view a list of movies that contain that tag - Bonus
   * All users can see how many users have top-ten-favorited a movie
   * Logged in users can submit suggestions for movies to add to database
 
