@@ -8,6 +8,6 @@
 * A logged in user can add a movie to a shelf by selecting the name of their shelf from the 'Add Movie' dropdown, updating the database in the background without causing a refresh/redirect on the frontend.
     * POST /api/shelves/:id/movies
 
-## Shelves
+## Switch between Shelves
 * A logged in user can switch which shelf is displayed by clicking a different shelf name, which updates the list of movies without causing a refresh/redirect.
     * GET /api/shelves/:id
