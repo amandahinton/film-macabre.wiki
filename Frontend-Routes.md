@@ -1,23 +1,23 @@
 # Routes that return an HTML page that the user can interact with
 
-All pages will have navigation bar with login/signup or logout buttons
+All pages will have navigation bar with login/signup/logout buttons. Logged in users will see a link to their profile in the nav.
 
 ## /register
-* This page displays a register form.
+* This page displays a registration form.
     * GET /register
     * POST /register
 
 ## /login
-* This page displays a log in form
+* This page displays a login form.
     * GET /login
     * POST /login
 
 ## /
-* The homepage displays three featured shelves and hero image with application introduction. Logged in users have a button to go to their profile page. Logged out users have a register button.
+* The homepage displays three featured shelves and hero image with application introduction. Logged in users have a button to go to their profile page. Logged out users have a register button. Additional movie discovery features may be added.
     * GET /
 
 ## /users/:id
-* This is their profile page, which includes the user's shelves and a list of their reviews.
+* This page shows the user's profile page, which includes their shelves and a list of their reviews.
     * GET users/:id
 
 ## /shelves/new
@@ -32,7 +32,7 @@ All pages will have navigation bar with login/signup or logout buttons
     * DELETE /shelves/:id
 
 ## /movies
-* This page displays all of the movies in our database ordered by various options (aggregate rating, most recently added, year released, alphabetical).  Users can also filter by tag, director, etc...
+* This page displays all of the movies in the database, ordered by various options (aggregate rating, most recently added, year released, alphabetical). Users can also filter by tag, director, or other available movie data.
     * GET /movies
 
 ## /movies/new
@@ -41,11 +41,11 @@ All pages will have navigation bar with login/signup or logout buttons
     * POST /movies/new
 
 ## /movies/:id
-* This page displays all of the available details of the movie including aggregate rating and truncated reviews.
+* This page displays all of the available details of an individual movie, including aggregate rating and truncated reviews.
     * GET /movies/:id
 
 ## /reviews/new
-* This page displays a form for users to submit a review.
+* This page displays a form for users to submit a review on a specific movie.
     * GET /reviews/new
     * POST /reviews/new
 
