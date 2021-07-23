@@ -29,7 +29,7 @@
   * Logged in users can edit and delete their own reviews
   * All users can view all the reviews of any movie
 
-### 6. Follows and Likes
+### 6. Follows and Likes - Bonus Feature
   * Logged in users can follow another user
   * Logged in users can like another user's shelf/playlist
   * Logged in users can see a list of who has followed them or liked their shelves
