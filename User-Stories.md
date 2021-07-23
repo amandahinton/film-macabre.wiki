@@ -57,14 +57,14 @@
             * So that I can get a preview of what this site has to offer and inspire to register.
 ### Updating Shelves
 * As a logged in user, I want to be able to edit my shelves by clicking an Edit button associated with the shelf.
-    * When I'm on the /shelves, /shelves/:id, or /users/:id/shelves pages:
+    * When I'm on the /shelves/:id pages:
         * I can click "Edit" to change the names of custom shelves.
         * I can click "Edit" to delete any movies from shelves.
         * I cannot edit the three default shelf name.
             * So that I can fix any errors or update my collections.
 ### Deleting Shelves
 * As a logged in user, I want to be able to delete my shelves by clicking an Delete button associated with the shelf.
-    * When I'm on the /shelves, /shelves/:id, or /users/:id/shelves pages:
+    * When I'm on the /shelves/:id pages:
         * I can click "Delete" to remove one of my custom shelves.
         * I cannot delete the three default shelves.
             * So that I can fix any errors or update my collections.
