@@ -27,9 +27,11 @@ All pages will have navigation bar with register/login and logout buttons. Logge
 
 ## /shelves/:id
 * This page displays all the movies in the user's shelf. If the logged in user owns the shelf, this page also displays an edit and delete button.
-    * GET /shelves/:id
-    * PUT /shelves/:id
-    * DELETE /shelves/:id
+    * GET /shelves/:id (view a shelf)
+    * PUT /shelves/:id (update the name of a custom shelf)
+    * DELETE /shelves/:id (delete a custom shelf)
+    * POST /shelves/:id/movies (add movie to shelf)
+    * DELETE /shelves/:id/movies (remove movie from shelf)
 
 ## /movies
 * This page displays all of the movies in the database, ordered by various options (aggregate rating, most recently added, year released, alphabetical). Users can also filter by tag, director, or other available movie data.
