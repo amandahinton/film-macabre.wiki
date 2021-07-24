@@ -52,7 +52,7 @@ This page displays a form for users to submit a review on a specific movie.
 * POST /movies/:id/reviews/new
 
 ## /reviews/:id
-This page displays one review in total.
+This page displays one review in its entirety.
 * GET /reviews/:id
 * PUT /reviews/:id
 * DELETE /reviews/:id
