@@ -30,8 +30,6 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to homepage.
             * So that I can easily log out to keep my information secure.
-### Following Other Users
-* As a logged in user, I want to follow other users
 
 ## Shelves
 ### Creating Shelves
