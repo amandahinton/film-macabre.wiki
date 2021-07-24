@@ -1,6 +1,6 @@
 # List of user stories for each feature and their respective acceptance criteria
 
-## User
+## Users
 
 ### Registering
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a registration form.
