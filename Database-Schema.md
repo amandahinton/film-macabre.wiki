@@ -11,7 +11,7 @@
 | lastName | varchar(50)  |  not null  | 
 | email  | varchar(100)  |  not null, unique  |   
 | age  | integer  |  not null |   
-| password  | varchar(50)  | not null   |   
+| password  | varchar | not null   |   
 * index on email
 
 
