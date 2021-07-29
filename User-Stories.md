@@ -26,7 +26,7 @@
         * I can click on a Demo User button to log me in and allow me access as a normal user.
             * So that I can test the site's features and functionality without needing to stop and enter credentials.
 ### Logging Out
-* As a logged in user, I want to log out via an easy-to-find logout button on the navigation bar.
+* As any user, I want to log out via an easy-to-find logout button on the navigation bar.
     * While on any page of the site:
         * I can log out of my account and be redirected to homepage.
             * So that I can easily log out to keep my information secure.
