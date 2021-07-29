@@ -49,7 +49,7 @@
     * When I'm on the ```/shelves/:id``` page:
         * I can view the content of the shelf, as well as the name of the shelf, when it was last updated, and who created it.
             * So that I can discover new movies and keep updated on what people are watching.
-* As a logged out user, I want to be able to view the featured homepage shelves.
+* As any user, I want to be able to view the featured homepage shelves.
     * When I'm on the ```/``` page:
         * I can view a small selection of curated shelves.
             * So that I can get a preview of what this site has to offer and inspire to register.
