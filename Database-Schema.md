@@ -12,6 +12,7 @@
 | email  | varchar(100)  |  not null, unique  |   
 | age  | integer  |  not null |   
 | password  | varchar | not null   |   
+| bio  | text |    |   
 * index on email
 
 
